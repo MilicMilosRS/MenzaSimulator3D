@@ -26,7 +26,7 @@ public:
 	std::vector<GameModel*> to_render;
 	std::vector<UIElement*> to_render_ui;
 
-	bool lightOn = false;
+	bool lightOn = true;
 
 	void remove_from_render(void* obj) {
 		to_render_ui.erase(std::remove(to_render_ui.begin(), to_render_ui.end(), obj), to_render_ui.end());
